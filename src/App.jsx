@@ -85,13 +85,13 @@ export default function App() {
               </h2>
               <ul className="results-list">
                 {results.map((item) => (
-                  <li key={item.id} className="result-item">
+                  <li key={item.id} className="result-item" data-id={item.id}>
                     <div className="result-avatar">
                       {item.email?.[0]?.toUpperCase() || '?'}
                     </div>
                     <div className="result-body">
-                      <div className="result-id">ID: {item.id}</div>
-                      <div className="result-email">{item.email}</div>
+                      <div className="result-name">{item.name}</div>
+                      <div className="result-score">{item.score}</div>
                     </div>
                   </li>
                 ))}
